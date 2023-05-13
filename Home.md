@@ -6,6 +6,8 @@ to try this code
 
 
 Day2 : 
-create new branch (Day2) and push changes to it.
-add admin dashboard, and some additions in identity but not completed yet.
+- create new branch (Day2) and push changes to it.
+- add admin dashboard, and some additions in identity but not completed yet.
+- make merge to main branch.
+
 
