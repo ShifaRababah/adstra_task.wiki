@@ -5,7 +5,7 @@ to try this code
 2) go to package manager console and command (update-database)
 
 
-day2:
+day2 : 
 create new branch (Day2) and push changes to it.
 add admin dashboard, and some additions in identity but not completed yet.
 
